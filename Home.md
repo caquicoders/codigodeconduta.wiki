@@ -1,14 +1,14 @@
-**O que é Código de Conduta? **
+**O que é Código de Conduta?**
 
-É um conjunto de regras para orientar a conduta e as atividades de um grupo de pessoas de acordo com os seus princípios e objetivos. Essas regras foram e continuarão sendo construídas ou editadas conforme necessidade e de acordo com o crescimento da comunidade, então poderão ser sempre consultadas. Esperamos que as regras sejam cumpridas e levadas a sério pela comunidade, assim como também estamos abertos a sugestões e críticas construtivas sobre elas quando for relevante. Ressaltamos que esse código será considerado pela comunidade em seus grupos e redes sociais, assim como todo e qualquer evento ou projeto organizado pela comunidade. 
+> É um conjunto de regras para orientar a conduta e as atividades de um grupo de pessoas de acordo com os seus princípios e objetivos. Essas regras foram e continuarão sendo construídas ou editadas conforme necessidade e de acordo com o crescimento da comunidade, então poderão ser sempre consultadas. Esperamos que as regras sejam cumpridas e levadas a sério pela comunidade, assim como também estamos abertos a sugestões e críticas construtivas sobre elas quando for relevante. Ressaltamos que esse código será considerado pela comunidade em seus grupos e redes sociais, assim como todo e qualquer evento ou projeto organizado pela comunidade. 
 
-**A Comunidade CaquiCoders **
+**A Comunidade CaquiCoders**
 
-Comunidade de tecnologia que foi criada em agosto de 2017 e que atualmente é organizada por Alexandre Malavasi, Claudiney Junior, Lucas Santos e Morganna Giovanelli. Somos todos profissionais da área de tecnologia residentes na região do Alto Tietê de São Paulo. E essa comunidade de tecnologia foi criada para estudantes e profissionais da área de TI que queiram aprender e compartilhar conhecimento com todos na região. Nosso objetivo é realizar eventos que sejam totalmente gratuitos no Alto Tietê para estudantes, profissionais e todos aqueles que queiram aprender e compartilhar conhecimento, independentemente do nível de conhecimento, do sexo, da idade e de qualquer outra coisa, promovendo encontros para também expandir o networking que é tão importante nessa área. 
+> Comunidade de tecnologia que foi criada em agosto de 2017 e que atualmente é organizada por Alexandre Malavasi, Claudiney Junior, Lucas Santos e Morganna Giovanelli. Somos todos profissionais da área de tecnologia residentes na região do Alto Tietê de São Paulo. E essa comunidade de tecnologia foi criada para estudantes e profissionais da área de TI que queiram aprender e compartilhar conhecimento com todos na região. Nosso objetivo é realizar eventos que sejam totalmente gratuitos no Alto Tietê para estudantes, profissionais e todos aqueles que queiram aprender e compartilhar conhecimento, independentemente do nível de conhecimento, do sexo, da idade e de qualquer outra coisa, promovendo encontros para também expandir o networking que é tão importante nessa área. 
 
-**Código de Conduta **
+**Código de Conduta**
 
-A Comunidade CaquiCoders deve ser um lugar seguro e convidativo para pessoas independentemente de: 
+**A Comunidade CaquiCoders deve ser um lugar seguro e convidativo para pessoas independentemente de:** 
 * Gênero, identidade de gênero ou expressão de gênero; 
 * Orientação sexual; 
 * Restrições físicas; 
@@ -41,18 +41,18 @@ A Comunidade CaquiCoders deve ser um lugar seguro e convidativo para pessoas ind
 * Cultivar uma rede de suporte, de compartilhamento de conhecimento e encorajamento para todos; 
 * Encorajar variadas formas de expressão de maneira responsável. 
 
-**Nós condenamos:  **
+**Nós condenamos:**
 * Perseguição, doxxing (investigar a vida de uma pessoa sem autorização) ou publicações indevidas de informações privadas; 
 * Ameaças e assédio de qualquer tipo; 
 * Qualquer comportamento que comprometa a segurança e participação dos demais membros; 
 * Essas atitudes NÃO SÃO CORRETAS. Se você não concorda com estas regras, por favor, cancele sua inscrição nesta comunidade. 
 
-**O desrespeito às regras desta comunidade, descritas nesse documento, acarretará consequências:  **
+**O desrespeito às regras desta comunidade, descritas nesse documento, acarretará consequências:**
 * Publicações que não estiverem de acordo com este Código de Conduta serão removidas; 
 * Cabe a organização da comunidade decidir se você será removido temporariamente ou permanentemente desta comunidade; 
 * Se você sofrer algum tipo de abuso, assédio, discriminação, ou se sentir inseguro, fale com um administrador. Se o administrador for a pessoa que você quer reportar, fale com outro administrador. 
 
-**Seguem os e-mails dos administradores da comunidade para contato: **
+**Seguem os e-mails dos administradores da comunidade para contato:**
 * Alexandre Malavasi: alexandre.malavasi@caquicoders.com.br 
 * Claudiney Junior: claudiney.jr@caquicoders.com.br 
 * Lucas Santos: lucas.silva@caquicoders.com.br 
@@ -69,9 +69,9 @@ Este Código de Conduta é válido em qualquer um dos projetos ou eventos realiz
 
 Este Código de Conduta foi gerado com base naqueles que são utilizados por muitas outras comunidades. Abaixo, seguem os links para consulta. 
 
-Fontes: 
-https://github.com/training-center/sobre/blob/master/CONDUCT.md 
-https://github.com/WoMakersCode/codigo-de-conduta 
-https://github.com/AndroidStudyGroup/Code-Of-Conduct 
-https://github.com/AndroidDevBR/Codigo-De-Conduta 
-https://rubyonrailsbrasil.com.br/codigo-de-conduta/ 
+**Fontes:** 
+* https://github.com/training-center/sobre/blob/master/CONDUCT.md 
+* https://github.com/WoMakersCode/codigo-de-conduta 
+* https://github.com/AndroidStudyGroup/Code-Of-Conduct 
+* https://github.com/AndroidDevBR/Codigo-De-Conduta 
+* https://rubyonrailsbrasil.com.br/codigo-de-conduta/ 
